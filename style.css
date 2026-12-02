@@ -1,0 +1,14 @@
+ body {
+  display: flex;
+  flex-direction: column-reverse;   /* stack everything vertically */
+  align-items: center;      /* center each item horizontally */
+  margin: 0;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  background: #fafafa;
+}
+
+.output {
+  max-width: 600px;         /* match the canvas width */
+  text-align: center;
+}
